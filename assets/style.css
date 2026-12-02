@@ -74,3 +74,7 @@ details summary{transition:color .2s}details p{animation:none}
 .photo-band{padding:0 0 64px}.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.gallery figure{margin:0}.gallery img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}.gallery-note{font-size:.8rem;color:#aaa;margin-top:10px}
 @media(max-width:767px){.gallery{grid-template-columns:repeat(2,1fr)}.photo-band{padding-bottom:48px}}
 .materials{color:#111}.materials h3{color:#111}
+.hero-bg{position:relative;background:linear-gradient(180deg,rgba(17,17,17,.78),rgba(17,17,17,.9)),var(--hero-bg) center 35%/cover no-repeat,#111}
+.hero-bg .wrap{z-index:1}
+.hero-bg{background-position:center,var(--hero-pos,50% 35%),center}
+@media(max-width:767px){.hero-bg{background-position:center,var(--hero-pos-m,50% 35%),center}}
