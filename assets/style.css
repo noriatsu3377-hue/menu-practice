@@ -71,3 +71,6 @@ details summary{transition:color .2s}details p{animation:none}
 @media(max-width:767px){.is-white .steps{grid-template-columns:1fr}.hero-cta{flex-direction:column;align-items:stretch}}
 .is-black summary::marker{color:#E8C98C}.is-white .worksheet{background:#fff}
 .is-black .timetable .time{color:#E8C98C}.is-white .eyebrow{color:#7d5f27}.is-white .number{color:#7d5f27}
+.photo-band{padding:0 0 64px}.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.gallery figure{margin:0}.gallery img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}.gallery-note{font-size:.8rem;color:#aaa;margin-top:10px}
+@media(max-width:767px){.gallery{grid-template-columns:repeat(2,1fr)}.photo-band{padding-bottom:48px}}
+.materials{color:#111}.materials h3{color:#111}
